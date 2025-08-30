@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+requests
+scikit-learn
+numpy
+pandas
+joblib
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+schedule
+asyncio-mqtt

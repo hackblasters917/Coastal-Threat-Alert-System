@@ -1,0 +1,31 @@
+/* frontend/src/App.css */
+.title {
+  text-align: center;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+.legend {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  font-size: 13px;
+  z-index: 1000;
+}
+
+.legend .dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.legend .dot.watch { background: #FFD54F; }
+.legend .dot.warning { background: #FF8A65; }
+.legend .dot.emergency { background: #E57373; }
